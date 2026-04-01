@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DIDemo/DIDemo.csproj" />
+  <Project Path="ElasticSearchDemo/ElasticSearchDemo.csproj" />
+</Solution>
