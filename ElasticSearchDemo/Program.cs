@@ -38,7 +38,7 @@ var searchResponse = await client.SearchAsync<User>(s => s
     .From(0)
     .Size(10)
     .Query(q => q
-        .Match(m => m //注意：因为 Name 是一个文本字段，默认会被分词，所以查询不到Tom2，因为Tom2会被分词为一个词，如果要接近模糊搜索，可以使用QueryStriung或者Wildcard，或者使用Esql
+        .Match(m => m //注意：因为 Name 是一个文本字段，默认会被分词，所以查询不到Tom2，因为Tom2会被分词为一个词，如果要接近模糊搜索，可以使用QueryString或者Wildcard，或者使用Esql
             .Field(f => f.Name)
             .Query("Tom")
         )
